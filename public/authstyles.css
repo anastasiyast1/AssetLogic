@@ -1,0 +1,69 @@
+body {
+    background-color:#41644a;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin-top: 200px;
+}
+#loginForm, #registerForm {
+    width: 400px;
+    margin: 240px auto;
+    text-align: center;
+}
+fieldset {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #dbd6d6;
+}
+fieldset input {
+    margin-top: 10px;
+    font-size: 16px;
+    padding: 3px;
+    border:none;
+}
+.authButton {
+    font-size: 16px;
+    padding: 3px;
+    border: 2px;
+}
+.authButton:hover {
+    background-color: #f8c662;
+    transition: 0.7s;
+    color: #222;
+    box-shadow: 0 0 15px 5px #f8c662;
+    border: none;
+    cursor: pointer;
+    color: #222;
+    text-shadow: 0 0 3px #222, 0 0 15px #222;
+}
+.hidden {
+    display: none;
+}
+* {
+    border-radius: 5px;
+}
+#submit {
+    font-size: 16px;
+    padding: 3px;
+    border: none;
+}
+#submit:hover {
+    background-color: #f8c662;
+    transition: 0.7s;
+    color: #222;
+    box-shadow: 0 0 15px 5px #f8c662;
+    border: none;
+    cursor: pointer;
+    color: #222;
+    text-shadow: 0 0 3px #222, 0 0 15px #222;
+}
+legend {
+    color:#f8c662;
+    font-size: 20px;
+}
+p {
+    color:#f8c662;
+}
+input, button {
+    background-color:#213722;
+    color:#f8c662;
+}

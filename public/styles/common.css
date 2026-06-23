@@ -1,0 +1,243 @@
+body {
+    background-color: #213722;
+    margin: 0;
+    display: block;
+}
+
+h2 {
+    color: #f8c662;
+    display: flex;
+}
+
+main {
+    position: fixed;
+    top: 60px;
+    display: block;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #2c263f;
+    color: #f8c662;
+    display: flex;
+    /*justify-content: center;*/
+    align-items: center;
+    padding: 0 20px;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+}
+
+.toggle-btn {
+    cursor: pointer;
+    margin-right: 20px;
+    font-size: 20px;
+}
+
+.main-menu {
+    display: flex;
+    align-items: center;
+    width: 50%;
+}
+
+.misc {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 40px;
+}
+
+/* Бокова панель */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 60px;
+    width: 250px;
+    height: 100%;
+    background: #41644a;
+    color: #f8c662;
+    padding: 20px;
+    transition: width 0.3s;
+    overflow: hidden;
+    font-family: Georgia, serif;
+}
+
+.sidebar.collapsed {
+    width: 50px;
+}
+
+.sidebar.collapsed .text {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Посилання */
+.sidebar a {
+    display: block;
+    color: #f8c662;
+    text-decoration: none;
+    margin: 10px 0;
+    padding-left: 10px;
+}
+
+.sidebar a:hover {
+    background: #213722;
+}
+
+/* Основний контент */
+.content {
+    margin-left: 730px;
+    margin-top: 70px;
+    color: #f8c662;
+    transition: margin-left 0.3s;
+    font-family: Georgia, serif;
+}
+
+.content.expanded {
+    margin-left: 70px;
+}
+
+.text {
+    font-size: 20px;
+    margin: 10px;
+    transition: opacity 0.2s;
+    text-wrap-mode: nowrap;
+    font-family: Georgia, serif;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+footer {
+    background-color: #595082;
+    display: block;
+    position: absolute;
+    bottom: 0;
+    padding: 0 20px;
+    width: 97.3%;
+    color: #f8c662;
+    font-family: Georgia, serif;
+}
+
+#page-content {
+    margin-left: 300px;
+    padding-right: 100px;
+    display: flex;
+    justify-content: flex-start;
+    height: 540px;
+    overflow-y: auto;
+    overflow-x: visible;
+}
+
+.form-container {
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    background: #41644a;
+    color: #f8c662;
+    border-radius: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 10px;
+    border: 1px solid #f8c662;
+    border-radius: 6px;
+    background: #213722;
+    color: white;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color:#213722;
+    color:#f8c662;
+    border-radius: 5px;
+    border: 1px solid #f8c662;
+    font-family: Georgia, serif;
+    
+}
+
+button:hover {
+    background-color: #f8c662;
+    transition: 0.7s;
+    color: #222;
+    box-shadow: 0 0 15px 5px #f8c662;
+    border: none;
+    cursor: pointer;
+    color: #222;
+    text-shadow: 0 0 3px #222, 0 0 15px #222;
+    font-family: Georgia, serif;
+}
+
+.part-search {
+    border: 2px solid #f8c662;
+    margin-top: 10px;
+    font-size: 14px;
+    padding: 8px;
+    background-color: #41644a;
+    color:#f8c662;
+    font-family: Georgia, serif;
+
+}
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    margin-left: 30px;
+    color: #f8c662;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #274128;
+}
+
+td.admin-only {
+    width: 100px;
+}
+
+td.admin-only button{
+    width: 120px;
+}
+
+.operation-tabs {
+    margin-left: 300px;
+    margin-top: 15px;
+}
